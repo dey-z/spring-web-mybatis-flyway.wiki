@@ -1,4 +1,4 @@
-# CheckStyle configuration in IntelliJ
+# (1) CheckStyle configuration in IntelliJ
 
 (a) install following plugin  
 https://plugins.jetbrains.com/plugin/7642-save-actions
@@ -9,5 +9,5 @@ https://plugins.jetbrains.com/plugin/7642-save-actions
 (c) Confirm Save Actions  
 ![Screen Shot 2022-04-07 at 23 40 34](https://user-images.githubusercontent.com/48423778/162225364-8a953c47-9baf-4428-9361-b66feed89870.png)
 
-# Eclipse XML Profile in IntelliJ
+# (2) Eclipse XML Profile in IntelliJ
 https://github.com/dey-z/spring-web-mybatis-flyway/pull/8
